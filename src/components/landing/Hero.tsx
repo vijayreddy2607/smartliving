@@ -1,4 +1,5 @@
 import { ArrowRight, MapPin } from "lucide-react";
+import { Link } from "@tanstack/react-router";
 
 export function Hero() {
   return (
@@ -28,13 +29,13 @@ export function Hero() {
           </p>
 
           <div className="mt-10 flex flex-col sm:flex-row gap-3 justify-center">
-            <a
-              href="#cta"
+            <Link
+              to="/profile"
               className="group inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-gradient-primary text-primary-foreground font-medium shadow-glow hover:shadow-soft transition-all"
             >
               Get Started
               <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
-            </a>
+            </Link>
             <a
               href="#how"
               className="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-background/80 backdrop-blur border border-border text-foreground font-medium hover:bg-background transition-colors"

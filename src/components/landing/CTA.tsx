@@ -1,4 +1,5 @@
 import { ArrowRight } from "lucide-react";
+import { Link } from "@tanstack/react-router";
 
 export function CTA() {
   return (
@@ -14,13 +15,13 @@ export function CTA() {
             <p className="mt-4 text-primary-foreground/80 max-w-xl mx-auto">
               Build your personalized relocation plan in minutes. No credit card needed.
             </p>
-            <a
-              href="#"
+            <Link
+              to="/profile"
               className="mt-8 group inline-flex items-center gap-2 px-7 py-3.5 rounded-xl bg-background text-foreground font-medium hover:bg-background/90 transition-colors"
             >
               Get Started Free
               <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
-            </a>
+            </Link>
           </div>
         </div>
       </div>

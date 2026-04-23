@@ -1,4 +1,5 @@
 import { Sparkles } from "lucide-react";
+import { Link } from "@tanstack/react-router";
 
 export function Navbar() {
   return (
@@ -15,12 +16,12 @@ export function Navbar() {
           <a href="#features" className="hover:text-foreground transition-colors">Features</a>
           <a href="#testimonials" className="hover:text-foreground transition-colors">Testimonials</a>
         </div>
-        <a
-          href="#cta"
+        <Link
+          to="/profile"
           className="px-4 py-2 rounded-lg bg-foreground text-background text-sm font-medium hover:opacity-90 transition-opacity"
         >
           Get Started
-        </a>
+        </Link>
       </nav>
     </header>
   );

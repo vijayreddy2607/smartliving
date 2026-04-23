@@ -1,0 +1,47 @@
+[
+  {
+    "id": "rev_001",
+    "area": "kharadi",
+    "author": "Rohit S.",
+    "rating": 4.5,
+    "review": "Great connectivity to IT parks. Food options are plenty and the local market is quite accessible. Rent is reasonable for the facilities provided.",
+    "helpful_count": 23,
+    "date": "2024-11-12"
+  },
+  {
+    "id": "rev_002",
+    "area": "viman_nagar",
+    "author": "Ananya M.",
+    "rating": 4.8,
+    "review": "One of the best areas to live in Pune if you can afford it. Phoenix Mall, great restaurants, and very safe neighbourhood. Worth the premium rent.",
+    "helpful_count": 45,
+    "date": "2024-12-01"
+  },
+  {
+    "id": "rev_003",
+    "area": "hadapsar",
+    "author": "Vikram P.",
+    "rating": 3.9,
+    "review": "Budget-friendly option. Good for people working in Magarpatta or SP Infocity. Can be congested during peak hours.",
+    "helpful_count": 18,
+    "date": "2024-10-20"
+  },
+  {
+    "id": "rev_004",
+    "area": "hinjewadi",
+    "author": "Priya K.",
+    "rating": 4.2,
+    "review": "Perfect if your office is in Hinjewadi IT Park. The co-living options are modern and well-maintained. Metro connectivity will make it even better.",
+    "helpful_count": 31,
+    "date": "2024-11-28"
+  },
+  {
+    "id": "rev_005",
+    "area": "baner",
+    "author": "Arjun T.",
+    "rating": 4.7,
+    "review": "Love the vibe of Baner! Lots of cafes, parks, and a great community feel. A bit expensive but absolutely worth it for the lifestyle.",
+    "helpful_count": 52,
+    "date": "2025-01-05"
+  }
+]

@@ -1,0 +1,162 @@
+[
+  {
+    "area_id": "A001",
+    "name": "Kharadi",
+    "avg_rent_pg": 8000,
+    "avg_rent_apartment": 14000,
+    "commute_times": {
+      "Kharadi": 5,
+      "Viman Nagar": 15,
+      "Hadapsar": 20,
+      "Hinjewadi": 45,
+      "Baner": 40
+    },
+    "lifestyle_tags": ["Social & Active", "Flexible"],
+    "safety_score": 8.2,
+    "food_options": ["Veg Only", "Non-Veg", "Both"],
+    "amenities": ["gym", "metro nearby", "market", "hospital", "tech park"],
+    "overall_rating": 4.2,
+    "description": "A thriving IT hub near the Pune-Ahmednagar Highway, home to many tech parks and modern apartments.",
+    "highlights": ["EON IT Park", "World Trade Center", "K-Mall", "Fountainhead Mall"]
+  },
+  {
+    "area_id": "A002",
+    "name": "Viman Nagar",
+    "avg_rent_pg": 11000,
+    "avg_rent_apartment": 22000,
+    "commute_times": {
+      "Kharadi": 15,
+      "Viman Nagar": 5,
+      "Hadapsar": 25,
+      "Hinjewadi": 45,
+      "Baner": 35
+    },
+    "lifestyle_tags": ["Social & Active"],
+    "safety_score": 8.7,
+    "food_options": ["Veg Only", "Non-Veg", "Both"],
+    "amenities": ["airport nearby", "mall", "restaurants", "hospital", "gym"],
+    "overall_rating": 4.5,
+    "description": "Premium cosmopolitan area near Pune airport with excellent dining, shopping, and nightlife.",
+    "highlights": ["Phoenix Marketcity", "Koregaon Park proximity", "Amanora Mall"]
+  },
+  {
+    "area_id": "A003",
+    "name": "Hadapsar",
+    "avg_rent_pg": 6500,
+    "avg_rent_apartment": 11000,
+    "commute_times": {
+      "Kharadi": 20,
+      "Viman Nagar": 25,
+      "Hadapsar": 5,
+      "Hinjewadi": 55,
+      "Baner": 45
+    },
+    "lifestyle_tags": ["Quiet & Peaceful", "Flexible"],
+    "safety_score": 7.5,
+    "food_options": ["Veg Only", "Non-Veg", "Both"],
+    "amenities": ["market", "hospital", "school", "park"],
+    "overall_rating": 3.8,
+    "description": "Rapidly developing suburb balancing affordability with good connectivity to major IT corridors.",
+    "highlights": ["Magarpatta City", "Seasons Mall", "SP Infocity"]
+  },
+  {
+    "area_id": "A004",
+    "name": "Hinjewadi",
+    "avg_rent_pg": 7500,
+    "avg_rent_apartment": 13000,
+    "commute_times": {
+      "Kharadi": 50,
+      "Viman Nagar": 45,
+      "Hadapsar": 55,
+      "Hinjewadi": 5,
+      "Baner": 15
+    },
+    "lifestyle_tags": ["Social & Active", "Flexible"],
+    "safety_score": 7.9,
+    "food_options": ["Veg Only", "Non-Veg", "Both"],
+    "amenities": ["tech park", "gym", "market", "co-working"],
+    "overall_rating": 4.0,
+    "description": "The Silicon Valley of Pune — India's largest IT park hub with modern housing projects.",
+    "highlights": ["Rajiv Gandhi IT Park", "Phase 1/2/3 IT Campuses", "Xion Mall"]
+  },
+  {
+    "area_id": "A005",
+    "name": "Baner",
+    "avg_rent_pg": 9500,
+    "avg_rent_apartment": 18000,
+    "commute_times": {
+      "Kharadi": 40,
+      "Viman Nagar": 35,
+      "Hadapsar": 45,
+      "Hinjewadi": 15,
+      "Baner": 5
+    },
+    "lifestyle_tags": ["Quiet & Peaceful", "Social & Active"],
+    "safety_score": 8.5,
+    "food_options": ["Veg Only", "Non-Veg", "Both"],
+    "amenities": ["cafe district", "gym", "park", "market", "hospital"],
+    "overall_rating": 4.4,
+    "description": "Upscale residential locality known for lush greenery, cafes, and a balanced work-life culture.",
+    "highlights": ["Balewadi Stadium", "Westend Mall", "Sus Road cafes"]
+  },
+  {
+    "area_id": "A006",
+    "name": "Wakad",
+    "avg_rent_pg": 7000,
+    "avg_rent_apartment": 12500,
+    "commute_times": {
+      "Kharadi": 50,
+      "Viman Nagar": 40,
+      "Hadapsar": 55,
+      "Hinjewadi": 10,
+      "Baner": 15
+    },
+    "lifestyle_tags": ["Quiet & Peaceful", "Flexible"],
+    "safety_score": 8.0,
+    "food_options": ["Veg Only", "Non-Veg", "Both"],
+    "amenities": ["market", "gym", "school", "park", "hospital"],
+    "overall_rating": 4.0,
+    "description": "A well-connected residential suburb adjacent to Hinjewadi IT Park, popular with working professionals.",
+    "highlights": ["D-Mart", "Wakad Chowk", "Dange Chowk"]
+  },
+  {
+    "area_id": "A007",
+    "name": "Koregaon Park",
+    "avg_rent_pg": 13000,
+    "avg_rent_apartment": 28000,
+    "commute_times": {
+      "Kharadi": 20,
+      "Viman Nagar": 10,
+      "Hadapsar": 20,
+      "Hinjewadi": 40,
+      "Baner": 30
+    },
+    "lifestyle_tags": ["Social & Active"],
+    "safety_score": 8.8,
+    "food_options": ["Veg Only", "Non-Veg", "Both"],
+    "amenities": ["restaurants", "cafes", "nightlife", "gym", "park", "hospital"],
+    "overall_rating": 4.6,
+    "description": "Pune's most premium address — vibrant nightlife, international cuisine, and luxury living.",
+    "highlights": ["German Bakery", "Osho Ashram", "The Orchid Hotel", "High-end clubs"]
+  },
+  {
+    "area_id": "A008",
+    "name": "Shivajinagar",
+    "avg_rent_pg": 8500,
+    "avg_rent_apartment": 16000,
+    "commute_times": {
+      "Kharadi": 25,
+      "Viman Nagar": 20,
+      "Hadapsar": 30,
+      "Hinjewadi": 35,
+      "Baner": 25
+    },
+    "lifestyle_tags": ["Flexible", "Quiet & Peaceful"],
+    "safety_score": 8.3,
+    "food_options": ["Veg Only", "Non-Veg", "Both"],
+    "amenities": ["metro", "market", "hospital", "university", "park"],
+    "overall_rating": 4.1,
+    "description": "Pune's central business district with excellent metro connectivity — ideal for those who commute often.",
+    "highlights": ["Pune Railway Station proximity", "FC Road", "JM Road", "Goodluck Cafe"]
+  }
+]

@@ -1,0 +1,93 @@
+{
+  "profile_20260423062303419020": {
+    "full_name": "Rahul Sharma",
+    "job_location": "Kharadi",
+    "monthly_salary": 80000.0,
+    "monthly_emi": 10000.0,
+    "monthly_savings_goal": 15000.0,
+    "outside_spending_budget": 8000.0,
+    "commute_tolerance": "15-30 min",
+    "lifestyle_preference": "Social & Active",
+    "food_preference": "Both",
+    "available_rent_budget": 47000.0,
+    "created_at": "2026-04-23T06:23:03.428865"
+  },
+  "profile_20260423082915860961": {
+    "full_name": "Priya Mehta",
+    "job_location": "Hinjewadi",
+    "monthly_salary": 75000.0,
+    "monthly_emi": 8000.0,
+    "monthly_savings_goal": 12000.0,
+    "outside_spending_budget": 7000.0,
+    "commute_tolerance": "15-30 min",
+    "lifestyle_preference": "Quiet & Peaceful",
+    "food_preference": "Veg Only",
+    "available_rent_budget": 48000.0,
+    "created_at": "2026-04-23T08:29:15.863904"
+  },
+  "profile_20260423085914145370": {
+    "full_name": "Aditya Kumar",
+    "job_location": "Hinjewadi",
+    "monthly_salary": 75000.0,
+    "monthly_emi": 8000.0,
+    "monthly_savings_goal": 12000.0,
+    "outside_spending_budget": 7000.0,
+    "commute_tolerance": "15-30 min",
+    "lifestyle_preference": "Quiet & Peaceful",
+    "food_preference": "Veg Only",
+    "available_rent_budget": 48000.0,
+    "created_at": "2026-04-23T08:59:14.146345"
+  },
+  "profile_20260423091806539574": {
+    "full_name": "Vijay Reddy",
+    "job_location": "Kharadi",
+    "monthly_salary": 80000.0,
+    "monthly_emi": 5000.0,
+    "monthly_savings_goal": 20000.0,
+    "outside_spending_budget": 10000.0,
+    "commute_tolerance": "Under 15 min",
+    "lifestyle_preference": "Quiet & Peaceful",
+    "food_preference": "Veg Only",
+    "available_rent_budget": 45000.0,
+    "created_at": "2026-04-23T09:18:06.541861"
+  },
+  "profile_20260423093049341465": {
+    "full_name": "Vijay Reddy",
+    "job_location": "Kharadi",
+    "monthly_salary": 80000.0,
+    "monthly_emi": 5000.0,
+    "monthly_savings_goal": 10000.0,
+    "outside_spending_budget": 5000.0,
+    "commute_tolerance": "30-45 min",
+    "lifestyle_preference": "Social & Active",
+    "food_preference": "Veg Only",
+    "available_rent_budget": 60000.0,
+    "created_at": "2026-04-23T09:30:49.347550"
+  },
+  "profile_20260423093927010698": {
+    "full_name": "Vijay Reddy",
+    "job_location": "Kharadi",
+    "monthly_salary": 80000.0,
+    "monthly_emi": 5000.0,
+    "monthly_savings_goal": 10000.0,
+    "outside_spending_budget": 5000.0,
+    "commute_tolerance": "30-45 min",
+    "lifestyle_preference": "Quiet & Peaceful",
+    "food_preference": "Veg Only",
+    "available_rent_budget": 60000.0,
+    "created_at": "2026-04-23T09:39:27.020951"
+  },
+  "profile_20260423094743289324": {
+    "full_name": "Vijay Reddy",
+    "job_location": "Kharadi",
+    "monthly_salary": 9000.0,
+    "monthly_emi": 1000.0,
+    "monthly_savings_goal": 1000.0,
+    "outside_spending_budget": 1000.0,
+    "commute_tolerance": "Under 15 min",
+    "lifestyle_preference": "Quiet & Peaceful",
+    "food_preference": "Both",
+    "available_rent_budget": 6000.0,
+    "created_at": "2026-04-23T09:47:43.290736"
+  }
+}
